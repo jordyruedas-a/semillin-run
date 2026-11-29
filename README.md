@@ -10,7 +10,7 @@
   <img alt="14 mundos" src="https://img.shields.io/badge/mundos-14%20×%206%20problemas-e0583c">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5%20·%20JavaScript-sin%20instalar-3f2631">
   <img alt="Node" src="https://img.shields.io/badge/liga-Node%20%2B%20PostgreSQL-336791">
-  <img alt="Licencia" src="https://img.shields.io/badge/licencia-ver%20LICENSE-blue">
+  <img alt="Licencia CC0" src="https://img.shields.io/badge/licencia-CC0%201.0-blue">
 </p>
 
 **Semillín Run** es un juego de navegador para practicar **Modelado y Simulación de Sistemas Dinámicos**.
@@ -47,7 +47,7 @@ ejemplos y ejercicios de clase.
 
 ## Cómo funciona una partida
 
-Juego de navegador para practicar la materia. Cada mundo es un tema práctico del curso y tiene **6 problemas**; al entrar se elige uno al azar. Cada problema es una variante de un ejemplo o ejercicio de clase: mismo procedimiento, misma fórmula y mismo formato de tabla, con otros datos.
+Cada mundo es un tema práctico del curso y tiene **6 problemas**; al entrar se elige uno al azar. Cada problema es una variante de un ejemplo o ejercicio de clase: mismo procedimiento, misma fórmula y mismo formato de tabla, con otros datos.
 
 El juego te da los datos del problema (la semilla y las constantes del generador, los números rectangulares y α, λ, el enunciado de la aplicación…) igual que en clase, y tú llenas la tabla celda por celda:
 
